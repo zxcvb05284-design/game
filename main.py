@@ -11,8 +11,8 @@ from account import load_db, save_db, make_password, check_password
 
 db = load_db()
 
-def register():
-    user_id = input("가입할 아이디 : ").strip()
+def register(): #015
+    user_id = input("가입할 아이디 : ").strip() 
     if not user_id or user_id in db:
         print("비어 있거나 이미 사용 중인 아이디입니다.")
         return
@@ -24,7 +24,7 @@ def register():
     save_db(db)
     print("회원가입 성공")
 
-def account_menu():
+def account_menu(): #015
     while True:
         i = input("1.  로그인     2.  회원가입      0.  종료:  ")
         if i == '1':
@@ -73,7 +73,7 @@ def choice():
         elif i == '렌': #010
             return Len()
         elif i == '아크':
-            return Ark()
+            return Ark() #013
         else:
             print("없는 캐릭터입니다.")
             print("다시 입력해주세요.")
@@ -102,7 +102,7 @@ def main(charic): #002
         charic._2nd_skill()
     elif i == 'e': #009
         charic._3rd_skill()
-    elif i == 'r': #009
+    elif i == 'r': #014
         charic._4th_skill()
     elif i == '0': #003
         return 0

@@ -61,7 +61,7 @@ class Lete(Interface):
             print(f"데미지{self.damagelist[2]}") #007
     def _4th_skill(self):
         for i in range(7):
-            print(f"데미지{self.damagelist[3]}")
+            print(f"데미지{self.damagelist[3]}") #014
 
 class Len(Interface): #010
     def __init__(self):
@@ -77,10 +77,10 @@ class Len(Interface): #010
             print(f"데미지{self.damagelist[2]}") 
     def _4th_skill(self):
         for i in range(7):
-            print(f"데미지{self.damagelist[3]}")
+            print(f"데미지{self.damagelist[3]}") #014
 
 
-class Ark(Interface):
+class Ark(Interface): #013
     def __init__(self):
         self.damagelist = ini_read("Ark")
     def _1st_skill(self):
@@ -94,5 +94,5 @@ class Ark(Interface):
             print(f"데미지{self.damagelist[2]}") 
     def _4th_skill(self):
         for i in range(7):
-            print(f"데미지{self.damagelist[3]}")
+            print(f"데미지{self.damagelist[3]}") #014
     
