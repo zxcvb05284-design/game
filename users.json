@@ -1,0 +1,18 @@
+{
+    "fromis9": {
+        "salt": "20292db8d8ad73cf0293e2e102507320",
+        "hash": "340d853c5e2be349866647d70928fd4dfae1004190ecdebb9729bda781507f2c"
+    },
+    "손영제": {
+        "salt": "b88fc4fa783bddc2be9c7824f9bbef4c",
+        "hash": "d37d63e584a56866a4b366d3aef534f7d371843a8dae14610869759822879dcd"
+    },
+    "모르겠어": {
+        "salt": "b5bdeeb83c1260f2b8bbe378ebe6079e",
+        "hash": "f3381f090694044928bdc13a15fb7981fbf6fbf21b03d191562bdde7e9371751"
+    },
+    "test1": {
+        "salt": "876908aa7839d0c458db0df6e6bf4462",
+        "hash": "d548629865e95456f1c3b33c1f51479ed2d499d48934458f3d5028f56e3029f5"
+    }
+}
